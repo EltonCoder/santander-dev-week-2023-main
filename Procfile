@@ -1,0 +1,1 @@
+web: java -jar build/libs/Santander-api-de-Elton-0.0.1-SNAPSHOT.jar
